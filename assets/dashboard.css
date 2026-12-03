@@ -1,0 +1,6 @@
+.mova-shield-widget{display:flex;gap:14px;align-items:flex-start}
+.mova-shield-widget ul{margin:0 0 6px 16px;list-style:disc}
+.mova-shield-score{flex:0 0 52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;color:#fff}
+.mova-shield-score--good{background:#00a32a}
+.mova-shield-score--ok{background:#dba617}
+.mova-shield-score--bad{background:#d63638}
